@@ -611,7 +611,9 @@ m_pData(ui.GetClientData()),
 m_nData(ui.GetIntData()),
 m_sLabel(ui.GetLabel()),
 m_bmp(ui.GetBitmap()),
-m_nIndex(ui.GetIndex())
+m_nIndex(ui.GetIndex()),
+m_bClip(ui.m_bClip),
+m_bWrap(ui.m_bWrap)
 {
     SetBackgroundColour(ui.GetBackgroundColour());
 }
